@@ -28,7 +28,7 @@ Your BPM (60–180), key, and 4-chord progression come first. Live changes apply
 Open `index.html` in a modern browser (or serve statically). Tap to start audio. Hardware MIDI keyboard accepted for live scale-locked melody notes.
 
 Samples:
-- Piano + Nylon: Meta Open Sound @514c926efecdb3c7812bf00eedf8e5c8d61dd681 (CC0)
+- Piano + Nylon: Meta Open Sound @e2ff154845994fe4135becc4d5b857c19f172784 (CC0)
 - Bass + Drums: PreEight@d58301e4a494555f411a2afbc448b724136eee76
 
-This is the summit of the MelodyLock / BassLock line.
+Full multi-chair implementation is complete and shippable under the WorkinWithAI Audio Engine rules. This is the summit of the MelodyLock / BassLock line.
